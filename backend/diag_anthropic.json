@@ -1,0 +1,717 @@
+{
+  "final_url": "https://www.anthropic.com/",
+  "title": "Home \\ Anthropic",
+  "idle": "idle",
+  "body_chars_domcontentloaded": 1391,
+  "body_chars_after_idle": 2353,
+  "body_chars_after_extra_2_5s": 2353,
+  "text_js_chars": 1705,
+  "text_js_capped": 1705,
+  "brand": {
+    "logo": null,
+    "favicon": "https://www.anthropic.com/favicon.ico",
+    "colors": [
+      "#f5f4ed",
+      "#e8e6dc",
+      "#faf9f5",
+      "#141413",
+      "#f0eee6",
+      "#30302e"
+    ],
+    "fonts": [
+      "anthropicSans",
+      "anthropicSerif"
+    ]
+  },
+  "diag": {
+    "ready": "complete",
+    "mains": [
+      {
+        "i": 0,
+        "tag": "MAIN",
+        "id": "main-content",
+        "cls": null,
+        "chars": 1705,
+        "preview": "AI research and products that put safety at the frontier. AI will have a vast impact on the world. Anthropic is a public benefit corporation dedicated to securing its benefits and "
+      },
+      {
+        "i": 1,
+        "tag": "ARTICLE",
+        "id": null,
+        "cls": null,
+        "chars": 1705,
+        "preview": "AI research and products that put safety at the frontier. AI will have a vast impact on the world. Anthropic is a public benefit corporation dedicated to securing its benefits and "
+      },
+      {
+        "i": 2,
+        "tag": "ARTICLE",
+        "id": null,
+        "cls": "fUM8lW_card",
+        "chars": 375,
+        "preview": "Announcements\n\nDec 21, 2026\nIntroducing Opus\u00a05.6 and Sonnet\u00a05.6\n\nMore intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, "
+      },
+      {
+        "i": 3,
+        "tag": "ARTICLE",
+        "id": null,
+        "cls": "fUM8lW_card",
+        "chars": 233,
+        "preview": "Science\n\nDec 17, 2026\nIntroducing Claude Conjectures\n\nAn open catalog of promising biology ideas our scientists found with Claude, plus up to $100 million in grants to help researc"
+      },
+      {
+        "i": 4,
+        "tag": "ARTICLE",
+        "id": null,
+        "cls": "fUM8lW_card",
+        "chars": 250,
+        "preview": "Announcements\n\nNov 9, 2026\nIntroducing Fable 5.2 and Mythos 5.2\n\nOur most capable models for daunting technical work. Claude Fable 5.2 sets a new bar in coding, finance, and the sc"
+      },
+      {
+        "i": 5,
+        "tag": "ARTICLE",
+        "id": null,
+        "cls": "xiAwRW_card",
+        "chars": 134,
+        "preview": "Institute\n\nThe Anthropic Institute\nOur effort to confront the most significant challenges that powerful AI will pose to our societies."
+      },
+      {
+        "i": 6,
+        "tag": "ARTICLE",
+        "id": null,
+        "cls": "xiAwRW_card",
+        "chars": 103,
+        "preview": "Alignment\n\nClaude's Constitution\nA detailed description of our vision for Claude\u2019s values and behavior."
+      },
+      {
+        "i": 7,
+        "tag": "ARTICLE",
+        "id": null,
+        "cls": "xiAwRW_card",
+        "chars": 136,
+        "preview": "Responsible Scaling Policy\n\nResponsible scaling policy\nOur voluntary framework for managing catastrophic risks from advanced AI systems."
+      },
+      {
+        "i": 8,
+        "tag": "ARTICLE",
+        "id": null,
+        "cls": "xiAwRW_card",
+        "chars": 115,
+        "preview": "Policy\n\nCore views on AI safety\nWhy we believe AI safety research is critical, and how we approach it at Anthropic."
+      }
+    ],
+    "mainCount": 9,
+    "bodyChars": 2353,
+    "flags": [
+      "cookie",
+      "accept all"
+    ],
+    "title": "Home \\ Anthropic",
+    "imgs": [
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "hN4zBq_icons",
+        "inHeader": false,
+        "w": 0,
+        "h": 0
+      },
+      {
+        "tag": "A",
+        "alt": null,
+        "src": "/news",
+        "aria": null,
+        "cls": "f9ZZrG_button f9ZZrG_corner-full f9ZZrG_variant-tertiary f9ZZrG_size-small",
+        "inHeader": true,
+        "w": 69,
+        "h": 28
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "",
+        "inHeader": true,
+        "w": 16,
+        "h": 16
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "",
+        "inHeader": true,
+        "w": 16,
+        "h": 16
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "",
+        "inHeader": true,
+        "w": 16,
+        "h": 16
+      },
+      {
+        "tag": "A",
+        "alt": null,
+        "src": "/",
+        "aria": "Anthropic",
+        "cls": "",
+        "inHeader": true,
+        "w": 170,
+        "h": 24
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "",
+        "inHeader": true,
+        "w": 170,
+        "h": 24
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "",
+        "inHeader": true,
+        "w": 0,
+        "h": 0
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "",
+        "inHeader": true,
+        "w": 16,
+        "h": 16
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "",
+        "inHeader": true,
+        "w": 16,
+        "h": 16
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "lqbdHG_icon",
+        "inHeader": true,
+        "w": 16,
+        "h": 16
+      },
+      {
+        "tag": "A",
+        "alt": null,
+        "src": "/search",
+        "aria": "Search",
+        "cls": "f9ZZrG_button f9ZZrG_corner-small f9ZZrG_variant-tertiary f9ZZrG_size-small f9ZZ",
+        "inHeader": true,
+        "w": 28,
+        "h": 28
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "lqbdHG_icon",
+        "inHeader": true,
+        "w": 20,
+        "h": 20
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "",
+        "inHeader": true,
+        "w": 20,
+        "h": 20
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "",
+        "inHeader": false,
+        "w": 20,
+        "h": 20
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "",
+        "inHeader": false,
+        "w": 20,
+        "h": 20
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "hN4zBq_icon",
+        "inHeader": true,
+        "w": 2,
+        "h": 2
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "hN4zBq_icon hN4zBq_icon-visible",
+        "inHeader": true,
+        "w": 12,
+        "h": 2
+      },
+      {
+        "tag": "A",
+        "alt": null,
+        "src": "/news/announcements",
+        "aria": null,
+        "cls": "wN10Da_link",
+        "inHeader": true,
+        "w": 103,
+        "h": 16
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "",
+        "inHeader": false,
+        "w": 16,
+        "h": 16
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "",
+        "inHeader": false,
+        "w": 16,
+        "h": 16
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "",
+        "inHeader": false,
+        "w": 16,
+        "h": 16
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "",
+        "inHeader": false,
+        "w": 16,
+        "h": 16
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "hN4zBq_icon",
+        "inHeader": true,
+        "w": 2,
+        "h": 2
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "hN4zBq_icon hN4zBq_icon-visible",
+        "inHeader": true,
+        "w": 12,
+        "h": 2
+      },
+      {
+        "tag": "A",
+        "alt": null,
+        "src": "/science",
+        "aria": null,
+        "cls": "wN10Da_link",
+        "inHeader": true,
+        "w": 49,
+        "h": 16
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "",
+        "inHeader": false,
+        "w": 16,
+        "h": 16
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "",
+        "inHeader": false,
+        "w": 16,
+        "h": 16
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "hN4zBq_icon",
+        "inHeader": true,
+        "w": 2,
+        "h": 2
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "hN4zBq_icon hN4zBq_icon-visible",
+        "inHeader": true,
+        "w": 12,
+        "h": 2
+      },
+      {
+        "tag": "A",
+        "alt": null,
+        "src": "/news/announcements",
+        "aria": null,
+        "cls": "wN10Da_link",
+        "inHeader": true,
+        "w": 103,
+        "h": 16
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "",
+        "inHeader": false,
+        "w": 16,
+        "h": 16
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "",
+        "inHeader": false,
+        "w": 16,
+        "h": 16
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "",
+        "inHeader": false,
+        "w": 16,
+        "h": 16
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "",
+        "inHeader": false,
+        "w": 16,
+        "h": 16
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "hN4zBq_icon",
+        "inHeader": true,
+        "w": 2,
+        "h": 2
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "hN4zBq_icon hN4zBq_icon-visible",
+        "inHeader": true,
+        "w": 12,
+        "h": 2
+      },
+      {
+        "tag": "A",
+        "alt": null,
+        "src": "/search?topic=institute",
+        "aria": null,
+        "cls": "wN10Da_link",
+        "inHeader": true,
+        "w": 53,
+        "h": 16
+      },
+      {
+        "tag": "IMG",
+        "alt": "",
+        "src": "https://assets.claude.com/2a239fddbd70f813ee7882d80bfff5ae6d3e85f0.jpg?w=2560&q=70&fm=webp&fit=max",
+        "aria": null,
+        "cls": "",
+        "inHeader": false,
+        "w": 286,
+        "h": 357
+      },
+      {
+        "tag": "svg",
+        "alt": null,
+        "src": "",
+        "aria": null,
+        "cls": "hN4zBq_icon",
+        "inHeader": true,
+        "w": 2,
+        "h": 2
+      }
+    ],
+    "headerHtml": "<header class=\"UTJ3Tq_root\" data-site-nav=\"true\" data-focus-mode=\"false\" data-hidden=\"false\"><nav class=\"UTJ3Tq_bar\" aria-label=\"Main\"><div class=\"UTJ3Tq_start\"><div><div class=\"_7u0keW_root\"><a data-component=\"AnchorButton\" data-variant=\"tertiary\" class=\"f9ZZrG_button f9ZZrG_corner-full f9ZZrG_variant-tertiary f9ZZrG_size-small\" href=\"/news\">News</a><button type=\"button\" tabindex=\"0\" aria-haspopup=\"menu\" id=\"base-ui-_R_6lqlkcnnb_\" class=\"f9ZZrG_button f9ZZrG_corner-full f9ZZrG_variant-tertiary f9ZZrG_size-small f9ZZrG_icon-format-trailing _4mzI4G_trigger\" aria-expanded=\"false\">Research<span class=\"f9ZZrG_icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0\" aria-hidden=\"true\"><path d=\"M14.128 7.16482C14.3126 6.95983 14.6298 6.94336 14.835 7.12771C15.0402 7.31242 15.0567 7.62952 14.8721 7.83477L10.372 12.835L10.2939 12.9053C10.2093 12.9667 10.1063 13 9.99995 13C9.85833 12.9999 9.72264 12.9402 9.62788 12.835L5.12778 7.83477L5.0682 7.75273C4.95072 7.55225 4.98544 7.28926 5.16489 7.12771C5.34445 6.96617 5.60969 6.95939 5.79674 7.09744L5.87193 7.16482L9.99995 11.7519L14.128 7.16482Z\"></path></svg></span></button><button type=\"button\" tabindex=\"0\" aria-haspopup=\"menu\" id=\"base-ui-_R_6nqlkcnnb_\" class=\"f9ZZrG_button f9ZZrG_corner-full f9ZZrG_variant-tertiary f9ZZrG_size-small f9ZZrG_icon-format-trailing _4mzI4G_trigger\" aria-expanded=\"false\">Policy<span class=\"f9ZZrG_icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0\" aria-hidden=\"true\"><path d=\"M14.128 7.16482C14.3126 6.95983 14.6298 6.94336 14.835 7.12771C15.0402 7.31242 15.0567 7.62952 14.8721 7.83477L10.372 12.835L10.2939 12.9053C10.2093 12.9667 10.1063 13 9.99995 13C9.85833 12.9999 9.72264 12.9402 9.62788 12.835L5.12778 7.83477L5.0682 7.75273C4.95072 7.55225 4.98544 7.28926 5.16489 7.12771C5.34445 6.96617 5.60969 6.95939 5.79674 7.09744L5.87193 7.16482L9.99995 11.7519L14.128 7.16482Z\"></path></svg></span></button><button type=\"button\" tabindex=\"0\" aria-haspopup=\"menu\" id=\"base-ui-_R_6pqlkcnnb_\" class=\"f9ZZrG_button f9ZZrG_corner-full f9ZZrG_variant-tertiary f9ZZrG_size-small f9ZZrG_icon-format-trailing _4mzI4G_trigger\" aria-expanded=\"false\">Commitments<span class=\"f9ZZrG_icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" style=\"flex-shrink:0\" aria-hidden=\"true\"><path d=\"M14.128 7.16482C14.3126 6.9",
+    "h1": [
+      "AI research and products that put safety at the frontier. AI will have a vast impact on the world. Anthropic is a public"
+    ]
+  },
+  "href_count": 37,
+  "hrefs": [
+    "#main-content",
+    "/news",
+    "/",
+    "/search",
+    "https://www.anthropic.com/legal/cookies",
+    "/claude-opus-5-6-and-sonnet-5-6",
+    "https://claude.ai/",
+    "/news/announcements",
+    "/claude-opus-5-6-and-sonnet-5-6",
+    "/claude/opus",
+    "/claude/sonnet",
+    "/document/claude-opus-5-6-sonnet-5-6-system-card",
+    "/claude-opus-5-6-and-sonnet-5-6",
+    "/science",
+    "/conjectures",
+    "https://conjectures.claude.com/",
+    "/conjectures",
+    "/news/announcements",
+    "/claude-fable-and-mythos-5-2",
+    "/claude/fable",
+    "/claude/mythos",
+    "/claude-fable-5-2-mythos-5-2-system-card",
+    "/claude-fable-and-mythos-5-2",
+    "/search?topic=institute",
+    "/institute",
+    "/research/team/alignment",
+    "/constitution",
+    "/search?topic=responsible-scaling-policy",
+    "/responsible-scaling-policy",
+    "/news/policy",
+    "/news/core-views-on-ai-safety",
+    "/",
+    "https://claude.ai/",
+    "https://platform.claude.com/",
+    "https://www.youtube.com/@anthropic-ai",
+    "https://x.com/AnthropicAI",
+    "https://www.linkedin.com/company/anthropicresearch"
+  ],
+  "keyword_matches_before_dedupe": [],
+  "picked": [],
+  "reject_reasons": {
+    "no_keyword": [
+      {
+        "href": "#main-content",
+        "url": "https://www.anthropic.com/"
+      },
+      {
+        "href": "/news",
+        "url": "https://www.anthropic.com/news"
+      },
+      {
+        "href": "/",
+        "url": "https://www.anthropic.com/"
+      },
+      {
+        "href": "/search",
+        "url": "https://www.anthropic.com/search"
+      },
+      {
+        "href": "https://www.anthropic.com/legal/cookies",
+        "url": "https://www.anthropic.com/legal/cookies"
+      },
+      {
+        "href": "/claude-opus-5-6-and-sonnet-5-6",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+        "href": "/news/announcements",
+        "url": "https://www.anthropic.com/news/announcements"
+      },
+      {
+        "href": "/claude-opus-5-6-and-sonnet-5-6",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+        "href": "/claude/opus",
+        "url": "https://www.anthropic.com/claude/opus"
+      },
+      {
+        "href": "/claude/sonnet",
+        "url": "https://www.anthropic.com/claude/sonnet"
+      },
+      {
+        "href": "/document/claude-opus-5-6-sonnet-5-6-system-card",
+        "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+      },
+      {
+        "href": "/claude-opus-5-6-and-sonnet-5-6",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+        "href": "/science",
+        "url": "https://www.anthropic.com/science"
+      },
+      {
+        "href": "/conjectures",
+        "url": "https://www.anthropic.com/conjectures"
+      },
+      {
+        "href": "/conjectures",
+        "url": "https://www.anthropic.com/conjectures"
+      },
+      {
+        "href": "/news/announcements",
+        "url": "https://www.anthropic.com/news/announcements"
+      },
+      {
+        "href": "/claude-fable-and-mythos-5-2",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      },
+      {
+        "href": "/claude/fable",
+        "url": "https://www.anthropic.com/claude/fable"
+      },
+      {
+        "href": "/claude/mythos",
+        "url": "https://www.anthropic.com/claude/mythos"
+      },
+      {
+        "href": "/claude-fable-5-2-mythos-5-2-system-card",
+        "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+      },
+      {
+        "href": "/claude-fable-and-mythos-5-2",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      },
+      {
+        "href": "/search?topic=institute",
+        "url": "https://www.anthropic.com/search?topic=institute"
+      },
+      {
+        "href": "/institute",
+        "url": "https://www.anthropic.com/institute"
+      },
+      {
+        "href": "/research/team/alignment",
+        "url": "https://www.anthropic.com/research/team/alignment"
+      },
+      {
+        "href": "/constitution",
+        "url": "https://www.anthropic.com/constitution"
+      },
+      {
+        "href": "/search?topic=responsible-scaling-policy",
+        "url": "https://www.anthropic.com/search?topic=responsible-scaling-policy"
+      },
+      {
+        "href": "/responsible-scaling-policy",
+        "url": "https://www.anthropic.com/responsible-scaling-policy"
+      },
+      {
+        "href": "/news/policy",
+        "url": "https://www.anthropic.com/news/policy"
+      },
+      {
+        "href": "/news/core-views-on-ai-safety",
+        "url": "https://www.anthropic.com/news/core-views-on-ai-safety"
+      },
+      {
+        "href": "/",
+        "url": "https://www.anthropic.com/"
+      }
+    ],
+    "offsite_or_bad_scheme": [
+      {
+        "href": "https://claude.ai/",
+        "url": "https://claude.ai/"
+      },
+      {
+        "href": "https://conjectures.claude.com/",
+        "url": "https://conjectures.claude.com/"
+      },
+      {
+        "href": "https://claude.ai/",
+        "url": "https://claude.ai/"
+      },
+      {
+        "href": "https://platform.claude.com/",
+        "url": "https://platform.claude.com/"
+      },
+      {
+        "href": "https://www.youtube.com/@anthropic-ai",
+        "url": "https://www.youtube.com/@anthropic-ai"
+      },
+      {
+        "href": "https://x.com/AnthropicAI",
+        "url": "https://x.com/AnthropicAI"
+      },
+      {
+        "href": "https://www.linkedin.com/company/anthropicresearch",
+        "url": "https://www.linkedin.com/company/anthropicresearch"
+      }
+    ]
+  },
+  "reject_counts": {
+    "no_keyword": 30,
+    "offsite_or_bad_scheme": 7
+  },
+  "extracted_text": "AI research and products that put safety at the frontier. AI will have a vast impact on the world. Anthropic is a public benefit corporation dedicated to securing its benefits and mitigating its risks.\n\ue11c\nClaude\n Opus 5.6\n\u2003\u2005and Sonnet 5.6\n\nMore intelligent models for coding, analysis, and visual work.\n\nRead more\nTry Claude\n\nAnnouncements\n\nDec 21, 2026\nIntroducing Opus\u00a05.6 and Sonnet\u00a05.6\n\nMore intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.\n\nModel Details\nOpus\nSonnet\nSystem Card\nView\nRead announcement\n\nScience\n\nDec 17, 2026\nIntroducing Claude Conjectures\n\nAn open catalog of promising biology ideas our scientists found with Claude, plus up to $100 million in grants to help researchers explore them.\n\nCatalog\nExplore\nRead announcement\n\nAnnouncements\n\nNov 9, 2026\nIntroducing Fable 5.2 and Mythos 5.2\n\nOur most capable models for daunting technical work. Claude Fable 5.2 sets a new bar in coding, finance, and the sciences.\n\nModel Details\nFable\nMythos\nSystem Card\nView\nRead announcement\nLearn more\nLearn more\n\nInstitute\n\nThe Anthropic Institute\nOur effort to confront the most significant challenges that powerful AI will pose to our societies.\n\nAlignment\n\nClaude's Constitution\nA detailed description of our vision for Claude\u2019s values and behavior.\n\nResponsible Scaling Policy\n\nResponsible scaling policy\nOur voluntary framework for managing catastrophic risks from advanced AI systems.\n\nPolicy\n\nCore views on AI safety\nWhy we believe AI safety research is critical, and how we approach it at Anthropic."
+}
