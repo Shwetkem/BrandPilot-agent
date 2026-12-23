@@ -66,7 +66,7 @@ def build_html(data: BrochureData, brand: BrandKit, theme: DesignTheme, sources:
     footer = f'<footer><p>Explore more</p><nav>{refs}</nav></footer>' if refs else ""
     cards = "".join(f"<section><h2>{escape(s.heading)}</h2><p>{escape(s.body)}</p></section>" for s in data.sections)
     return f"""<!doctype html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en"><head><meta charset="utf-8"><base target="_blank">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(data.company)}</title>
 <link href="https://fonts.googleapis.com/css2?{families}&display=swap" rel="stylesheet">
